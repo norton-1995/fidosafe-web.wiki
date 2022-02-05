@@ -1,4 +1,4 @@
-# Future Features
+# Ideas of Future Features
 
 ### 1. Remove "This Debot can threaten the security of your data and funds"
 
